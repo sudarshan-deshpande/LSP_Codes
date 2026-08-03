@@ -1,0 +1,20 @@
+# Compiled binaries
+*.out
+*.o
+*.a
+*.so
+
+# Debug symbols
+*.dSYM/
+
+# Core dumps
+core
+core.*
+
+# VS Code local settings
+.vscode/
+
+# Temporary files
+*.swp
+*.swo
+*~
