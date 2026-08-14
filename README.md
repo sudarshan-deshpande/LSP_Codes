@@ -1,6 +1,6 @@
 # Linux System Programming (LSP) Codes
 
-This repository contains my Linux System Programming practice codes, assignments, and experiments.
+This repository contains my Linux System Programming practice codes and experiments.
 
 ## Folder Structure
 
